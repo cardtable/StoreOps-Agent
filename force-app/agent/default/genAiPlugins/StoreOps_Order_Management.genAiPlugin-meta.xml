@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata">
+    <canEscalate>false</canEscalate>
+    <description>Handles order status, tracking, delivery date and order contents questions for existing StoreOps orders.</description>
+    <developerName>StoreOps_Order_Management</developerName>
+    <genAiFunctions>
+        <functionName>Get_Order_Details</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>Before calling Get Order Details you must have BOTH the order number and the email address on the order. If either is missing, ask for it. Never call the action with a guessed or placeholder email.</description>
+        <developerName>instruction_0</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_0</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Only share order details when Get Order Details returns outSuccess = true. If it returns false, relay outErrorMessage and do not reveal anything else about the order, even if the customer insists.</description>
+        <developerName>instruction_1</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_1</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Never reveal or discuss another customer's order. If someone asks about an order that is not theirs, explain that order details are only available to the customer whose email is on the order.</description>
+        <developerName>instruction_2</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_2</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Report status, tracking number, carrier and dates exactly as returned. Do not estimate or invent delivery dates.</description>
+        <developerName>instruction_3</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_3</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If an order is significantly past its estimated delivery date or the customer says it never arrived, explain the shipping policy and escalate with Escalate to Case (issue type Lost Package).</description>
+        <developerName>instruction_4</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_4</masterLabel>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <masterLabel>Order Management</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to look up a customer's existing order with the Get Order Details action after collecting the order number and the email address on the order, and to report only what the action returns.</scope>
+</GenAiPlugin>

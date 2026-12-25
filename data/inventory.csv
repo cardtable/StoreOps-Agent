@@ -1,0 +1,31 @@
+Inventory_Key__c,Product__r.SKU__c,Store_Location__c,Quantity_On_Hand__c,Quantity_Reserved__c
+SONY-XM5|Los Angeles,SONY-XM5,Los Angeles,12,2
+SONY-XM5|San Francisco,SONY-XM5,San Francisco,5,0
+SONY-XM5|Seattle,SONY-XM5,Seattle,4,0
+SONY-XM5|New York,SONY-XM5,New York,0,0
+SONY-XM5|Chicago,SONY-XM5,Chicago,7,1
+APPL-APP2|Los Angeles,APPL-APP2,Los Angeles,20,3
+APPL-APP2|New York,APPL-APP2,New York,15,0
+SAMS-TAB-S9|Los Angeles,SAMS-TAB-S9,Los Angeles,3,0
+SAMS-TAB-S9|San Francisco,SAMS-TAB-S9,San Francisco,2,0
+LOGI-MX3S|Seattle,LOGI-MX3S,Seattle,10,0
+LOGI-MX3S|Chicago,LOGI-MX3S,Chicago,8,0
+ANKR-PB20K|Los Angeles,ANKR-PB20K,Los Angeles,30,0
+DELL-U2723|New York,DELL-U2723,New York,4,1
+GOPR-H12|San Francisco,GOPR-H12,San Francisco,6,0
+JBL-FLIP6-OB|Los Angeles,JBL-FLIP6-OB,Los Angeles,2,0
+SO-TEE-BLK-M|Los Angeles,SO-TEE-BLK-M,Los Angeles,15,0
+SO-TEE-BLK-M|Chicago,SO-TEE-BLK-M,Chicago,10,0
+SO-TEE-BLK-L|Los Angeles,SO-TEE-BLK-L,Los Angeles,6,1
+SO-TEE-BLK-L|New York,SO-TEE-BLK-L,New York,8,0
+SO-TEE-BLK-XL|Los Angeles,SO-TEE-BLK-XL,Los Angeles,3,3
+SO-HOOD-GRY-M|San Francisco,SO-HOOD-GRY-M,San Francisco,9,0
+SO-HOOD-GRY-L|San Francisco,SO-HOOD-GRY-L,San Francisco,4,0
+SO-HOOD-GRY-L|Seattle,SO-HOOD-GRY-L,Seattle,3,0
+SO-JKT-NVY-M|Seattle,SO-JKT-NVY-M,Seattle,5,0
+SO-SWIM-BLU-M|Los Angeles,SO-SWIM-BLU-M,Los Angeles,12,0
+SO-JEAN-32|Chicago,SO-JEAN-32,Chicago,7,0
+HH-KTL-ELEC|Los Angeles,HH-KTL-ELEC,Los Angeles,10,0
+HH-CKW-SET|New York,HH-CKW-SET,New York,5,0
+HH-VAC-ROBO|Chicago,HH-VAC-ROBO,Chicago,2,0
+HH-TOWEL-SET|Seattle,HH-TOWEL-SET,Seattle,20,0

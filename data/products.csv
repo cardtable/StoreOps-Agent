@@ -1,0 +1,21 @@
+SKU__c,Name,Category__c,Price__c,Returnable__c,Final_Sale__c,Brand__c,Size__c,Search_Keywords__c
+SONY-XM5,Sony WH-1000XM5 Headphones,Electronics,299.99,true,false,Sony,,sony headphones wh-1000xm5 xm5 noise cancelling wireless
+APPL-APP2,Apple AirPods Pro (2nd Gen),Electronics,249.00,true,false,Apple,,apple airpods pro earbuds wireless
+SAMS-TAB-S9,Samsung Galaxy Tab S9,Electronics,449.99,true,false,Samsung,,samsung galaxy tab s9 tablet android
+LOGI-MX3S,Logitech MX Master 3S Mouse,Electronics,99.99,true,false,Logitech,,logitech mx master 3s mouse wireless
+ANKR-PB20K,Anker 20K Power Bank,Electronics,49.99,true,false,Anker,,anker power bank portable charger battery
+DELL-U2723,Dell UltraSharp 27 Monitor,Electronics,579.99,true,false,Dell,,dell ultrasharp 27 monitor display screen
+GOPR-H12,GoPro HERO12 Black,Electronics,349.99,true,false,GoPro,,gopro hero12 action camera
+JBL-FLIP6-OB,JBL Flip 6 Speaker (Open-Box Clearance),Electronics,79.99,false,true,JBL,,jbl flip 6 bluetooth speaker open box
+SO-TEE-BLK-M,StoreOps Essential Tee Black M,Clothing,24.99,true,false,StoreOps,M,essential tee t-shirt black medium
+SO-TEE-BLK-L,StoreOps Essential Tee Black L,Clothing,24.99,true,false,StoreOps,L,essential tee t-shirt black large
+SO-TEE-BLK-XL,StoreOps Essential Tee Black XL,Clothing,24.99,true,false,StoreOps,XL,essential tee t-shirt black extra large xl
+SO-HOOD-GRY-M,StoreOps Fleece Hoodie Grey M,Clothing,59.99,true,false,StoreOps,M,fleece hoodie grey sweatshirt medium
+SO-HOOD-GRY-L,StoreOps Fleece Hoodie Grey L,Clothing,59.99,true,false,StoreOps,L,fleece hoodie grey sweatshirt large
+SO-JKT-NVY-M,StoreOps Waterproof Jacket Navy M,Clothing,129.99,true,false,StoreOps,M,waterproof rain jacket navy coat medium
+SO-SWIM-BLU-M,StoreOps Swim Shorts Blue M (Final Sale),Clothing,34.99,false,true,StoreOps,M,swim shorts trunks blue swimwear
+SO-JEAN-32,StoreOps Slim Jeans 32,Clothing,69.99,true,false,StoreOps,32,slim jeans denim pants
+HH-KTL-ELEC,Electric Kettle 1.7L,Household,49.99,true,false,StoreOps Home,,electric kettle tea water boiler
+HH-CKW-SET,Nonstick Cookware Set 10pc,Household,189.99,true,false,StoreOps Home,,nonstick cookware pots pans set
+HH-VAC-ROBO,Robot Vacuum,Household,379.99,true,false,StoreOps Home,,robot vacuum cleaner robotic
+HH-TOWEL-SET,Bath Towel Set,Household,39.99,true,false,StoreOps Home,,bath towel set cotton

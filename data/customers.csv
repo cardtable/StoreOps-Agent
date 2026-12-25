@@ -1,0 +1,21 @@
+StoreOps_Customer_Id__c,FirstName,LastName,Email,Phone,MailingCity
+CUST-001,Alex,Rivera,alex.rivera@example.com,555-0101,San Francisco
+CUST-002,Jordan,Lee,jordan.lee@example.com,555-0102,Seattle
+CUST-003,Priya,Patel,priya.patel@example.com,555-0103,New York
+CUST-004,Marcus,Chen,marcus.chen@example.com,555-0104,Chicago
+CUST-005,Sofia,Garcia,sofia.garcia@example.com,555-0105,Los Angeles
+CUST-006,Ethan,Brooks,ethan.brooks@example.com,555-0106,San Francisco
+CUST-007,Olivia,Nguyen,olivia.nguyen@example.com,555-0107,Seattle
+CUST-008,Daniel,Okafor,daniel.okafor@example.com,555-0108,New York
+CUST-009,Grace,Thompson,grace.thompson@example.com,555-0109,Chicago
+CUST-010,Liam,Walsh,liam.walsh@example.com,555-0110,Los Angeles
+CUST-011,Ava,Martinez,ava.martinez@example.com,555-0111,San Francisco
+CUST-012,Noah,Johnson,noah.johnson@example.com,555-0112,Seattle
+CUST-013,Mia,Robinson,mia.robinson@example.com,555-0113,New York
+CUST-014,Lucas,Silva,lucas.silva@example.com,555-0114,Chicago
+CUST-015,Chloe,Davis,chloe.davis@example.com,555-0115,Los Angeles
+CUST-016,Henry,Adams,henry.adams@example.com,555-0116,San Francisco
+CUST-017,Zoe,Bennett,zoe.bennett@example.com,555-0117,Seattle
+CUST-018,Samuel,Wright,samuel.wright@example.com,555-0118,New York
+CUST-019,Isabella,Rossi,isabella.rossi@example.com,555-0119,Chicago
+CUST-020,Mateo,Alvarez,mateo.alvarez@example.com,555-0120,Los Angeles

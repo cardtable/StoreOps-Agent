@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Use this action when a customer requests an actual return or exchange. Collect the order number, the email on the order, the item (SKU from the order), whether it is a return or exchange, the reason, the item condition, and for exchanges the replacement SKU before invoking. Follow the returned decision exactly: report outExplanation, give outRequestID when present, never promise a refund before approval, and if outEscalationRecommended is true also call Escalate_To_Case.</description>
+    <invocationTarget>Process_Return_Exchange</invocationTarget>
+    <invocationTargetType>flow</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Process Return or Exchange</masterLabel>
+</GenAiFunction>

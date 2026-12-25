@@ -1,0 +1,24 @@
+{
+  "required": [
+    "inOrderNumber",
+    "inCustomerEmail"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "inOrderNumber": {
+      "title": "inOrderNumber",
+      "description": "Customer-facing order number, e.g. ORD-1042.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inCustomerEmail": {
+      "title": "inCustomerEmail",
+      "description": "Email address on the order, used to verify the customer's identity.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": true,
+      "copilotAction:isUserInput": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

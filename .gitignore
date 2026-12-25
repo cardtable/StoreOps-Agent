@@ -1,0 +1,16 @@
+# Salesforce CLI
+.sfdx/
+.sf/
+*.log
+# Local secrets / org auth (never commit)
+.env
+*.key
+authUrl*.txt
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+# Agent test run output
+evaluation/runs/*.json
+build/

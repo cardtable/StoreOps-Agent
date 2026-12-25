@@ -1,0 +1,78 @@
+{
+  "unevaluatedProperties": false,
+  "properties": {
+    "outSuccess": {
+      "title": "outSuccess",
+      "description": "True if the request was evaluated without errors (check outDecision for the outcome).",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outRequestID": {
+      "title": "outRequestID",
+      "description": "Return request number (RR-xxxxx) if a request record was created.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outDecision": {
+      "title": "outDecision",
+      "description": "Request Created, Pending Approval, Rejected, Unavailable or Error.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outStatus": {
+      "title": "outStatus",
+      "description": "Return request status: Submitted, Pending Review or Rejected.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outApprovalRequired": {
+      "title": "outApprovalRequired",
+      "description": "True if a StoreOps employee must approve before any refund/exchange.",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outEscalationRecommended": {
+      "title": "outEscalationRecommended",
+      "description": "True for high-value refunds (> $300): also create a Case with Escalate_To_Case.",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outRefundAmount": {
+      "title": "outRefundAmount",
+      "description": "Estimated refund in USD if approved and received. NOT a completed refund.",
+      "lightning:type": "lightning__numberType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outExplanation": {
+      "title": "outExplanation",
+      "description": "Policy explanation to relay to the customer.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outErrorMessage": {
+      "title": "outErrorMessage",
+      "description": "Validation or system error message.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

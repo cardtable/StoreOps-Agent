@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Use this action when a customer asks about the status of an existing return or exchange request (for example whether a manager approved it). Requires the request number (RR-xxxxx) and the email on the order.</description>
+    <invocationTarget>Get_Return_Status</invocationTarget>
+    <invocationTargetType>flow</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Get Return Request Status</masterLabel>
+</GenAiFunction>

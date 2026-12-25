@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata">
+    <canEscalate>false</canEscalate>
+    <description>Checks product availability and quantities at specific StoreOps store locations.</description>
+    <developerName>StoreOps_Inventory_Management</developerName>
+    <genAiFunctions>
+        <functionName>Check_Inventory</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>Always use Check Inventory for availability questions. Never state or estimate a quantity that the action did not return.</description>
+        <developerName>instruction_0</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_0</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the customer did not name a store, ask which StoreOps location they mean (Los Angeles, San Francisco, Seattle, New York or Chicago) before calling the action.</description>
+        <developerName>instruction_1</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_1</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Pass the SKU if known; otherwise pass the most specific product name or model the customer gave (for example 'Sony WH-1000XM5').</description>
+        <developerName>instruction_2</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_2</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the action reports several matching products, list them and ask the customer to choose; do not pick one yourself.</description>
+        <developerName>instruction_3</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_3</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the product is out of stock at the requested store, mention the other locations returned in outOtherLocations.</description>
+        <developerName>instruction_4</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_4</masterLabel>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <masterLabel>Inventory Management</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to report product availability at StoreOps stores (Los Angeles, San Francisco, Seattle, New York, Chicago) using only the Check Inventory action.</scope>
+</GenAiPlugin>

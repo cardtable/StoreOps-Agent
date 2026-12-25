@@ -1,0 +1,70 @@
+{
+  "unevaluatedProperties": false,
+  "properties": {
+    "outSuccess": {
+      "title": "outSuccess",
+      "description": "True if a single product and a valid store were resolved.",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outProductName": {
+      "title": "outProductName",
+      "description": "Resolved product name.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outSKU": {
+      "title": "outSKU",
+      "description": "Resolved product SKU.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outStoreLocation": {
+      "title": "outStoreLocation",
+      "description": "Canonical store name used for the lookup.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outAvailableQuantity": {
+      "title": "outAvailableQuantity",
+      "description": "Units available to sell (on hand minus reserved).",
+      "lightning:type": "lightning__numberType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outInStock": {
+      "title": "outInStock",
+      "description": "True if at least one unit is available at the store.",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outOtherLocations": {
+      "title": "outOtherLocations",
+      "description": "Other stores that have this product available, with quantities.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outErrorMessage": {
+      "title": "outErrorMessage",
+      "description": "Why the check failed (unknown store, unknown product, ambiguous product). Safe to show.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

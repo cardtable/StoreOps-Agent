@@ -1,0 +1,51 @@
+Order_Number__c,Name,Customer__r.StoreOps_Customer_Id__c,Customer_Email__c,Customer_Name__c,Order_Status__c,Order_Date__c,Ship_Date__c,Estimated_Delivery_Date__c,Delivery_Date__c,Shipping_Method__c,Carrier__c,Tracking_Number__c,Total_Amount__c,Fulfillment_Location__c
+ORD-1001,ORD-1001,CUST-002,jordan.lee@example.com,Jordan Lee,Delivered,2026-12-11,2026-12-12,2026-12-15,2026-12-15,Standard,UPS,TRK24942603,49.99,Online
+ORD-1002,ORD-1002,CUST-003,priya.patel@example.com,Priya Patel,Delivered,2026-11-05,2026-11-07,2026-11-10,2026-11-10,Standard,UPS,TRK46913810,59.99,Online
+ORD-1003,ORD-1003,CUST-004,marcus.chen@example.com,Marcus Chen,Delivered,2026-12-16,2026-12-17,2026-12-20,2026-12-20,Express,UPS,TRK39958838,34.99,Online
+ORD-1004,ORD-1004,CUST-005,sofia.garcia@example.com,Sofia Garcia,Delivered,2026-12-14,2026-12-15,2026-12-18,2026-12-18,Standard,USPS,TRK23756669,249.00,Online
+ORD-1005,ORD-1005,CUST-006,ethan.brooks@example.com,Ethan Brooks,Delivered,2026-12-13,2026-12-14,2026-12-17,2026-12-17,Standard,UPS,TRK83197857,24.99,Online
+ORD-1006,ORD-1006,CUST-007,olivia.nguyen@example.com,Olivia Nguyen,Delivered,2026-12-13,2026-12-14,2026-12-17,2026-12-17,Standard,FedEx,TRK89254563,24.99,Online
+ORD-1007,ORD-1007,CUST-008,daniel.okafor@example.com,Daniel Okafor,Delivered,2026-12-15,2026-12-16,2026-12-19,2026-12-19,Standard,UPS,TRK14265799,379.99,Online
+ORD-1008,ORD-1008,CUST-009,grace.thompson@example.com,Grace Thompson,Delivered,2026-11-10,2026-11-12,2026-11-15,2026-11-15,Express,UPS,TRK22575562,449.99,Online
+ORD-1009,ORD-1009,CUST-010,liam.walsh@example.com,Liam Walsh,Delivered,2026-12-01,2026-12-02,2026-12-05,2026-12-05,Standard,USPS,TRK41227216,99.99,Online
+ORD-1010,ORD-1010,CUST-011,ava.martinez@example.com,Ava Martinez,Delivered,2026-12-12,2026-12-13,2026-12-16,2026-12-16,Standard,UPS,TRK90801586,59.99,Online
+ORD-1011,ORD-1011,CUST-012,noah.johnson@example.com,Noah Johnson,Delivered,2026-12-12,2026-12-13,2026-12-16,2026-12-16,Standard,UPS,TRK85329037,129.99,Online
+ORD-1012,ORD-1012,CUST-013,mia.robinson@example.com,Mia Robinson,Shipped,2026-12-03,2026-12-05,2026-12-13,,Standard,USPS,TRK97226012,189.99,Online
+ORD-1013,ORD-1013,CUST-014,lucas.silva@example.com,Lucas Silva,Processing,2026-12-24,,2026-12-30,,Standard,,,139.98,Online
+ORD-1014,ORD-1014,CUST-015,chloe.davis@example.com,Chloe Davis,Delivered,2026-11-15,2026-11-17,2026-11-20,2026-11-20,Standard,FedEx,TRK83140807,349.99,Online
+ORD-1015,ORD-1015,CUST-016,henry.adams@example.com,Henry Adams,Delivered,2026-12-19,2026-12-20,2026-12-22,2026-12-22,Express,FedEx,TRK39587039,579.99,Online
+ORD-1016,ORD-1016,CUST-019,isabella.rossi@example.com,Isabella Rossi,Delivered,2026-11-14,2026-11-15,2026-11-16,2026-11-16,Express,FedEx,TRK38898923,129.99,Online
+ORD-1017,ORD-1017,CUST-004,marcus.chen@example.com,Marcus Chen,Delivered,2026-10-22,2026-10-23,2026-10-27,2026-10-27,Standard,UPS,TRK81971316,24.99,Online
+ORD-1018,ORD-1018,CUST-013,mia.robinson@example.com,Mia Robinson,Delivered,2026-09-01,2026-09-02,2026-09-03,2026-09-03,Express,FedEx,TRK40587988,439.98,Online
+ORD-1019,ORD-1019,CUST-003,priya.patel@example.com,Priya Patel,Shipped,2026-12-24,2026-12-25,2026-12-29,,Standard,USPS,TRK38119557,639.98,Online
+ORD-1020,ORD-1020,CUST-009,grace.thompson@example.com,Grace Thompson,Delivered,2026-10-28,2026-10-29,2026-11-02,2026-11-02,Standard,USPS,TRK46231783,79.99,Online
+ORD-1021,ORD-1021,CUST-018,samuel.wright@example.com,Samuel Wright,Delivered,2026-08-24,2026-08-25,2026-08-26,2026-08-26,Express,USPS,TRK38317637,577.99,Online
+ORD-1022,ORD-1022,CUST-011,ava.martinez@example.com,Ava Martinez,Delivered,2026-07-11,2026-07-12,2026-07-16,2026-07-16,Standard,USPS,TRK67503414,109.97,Online
+ORD-1023,ORD-1023,CUST-013,mia.robinson@example.com,Mia Robinson,Delivered,2026-10-11,2026-10-12,2026-10-16,2026-10-16,Standard,USPS,TRK31472420,249.00,Online
+ORD-1024,ORD-1024,CUST-014,lucas.silva@example.com,Lucas Silva,Delivered,2026-08-09,2026-08-10,2026-08-14,2026-08-14,Standard,UPS,TRK55657579,264.97,Online
+ORD-1025,ORD-1025,CUST-010,liam.walsh@example.com,Liam Walsh,Delivered,2026-07-22,2026-07-23,2026-07-27,2026-07-27,Standard,USPS,TRK50056581,74.98,Online
+ORD-1026,ORD-1026,CUST-017,zoe.bennett@example.com,Zoe Bennett,Delivered,2026-10-07,2026-10-08,2026-10-12,2026-10-12,Standard,UPS,TRK75579548,49.99,Online
+ORD-1027,ORD-1027,CUST-004,marcus.chen@example.com,Marcus Chen,Processing,2026-12-22,,,,Standard,,,379.99,Online
+ORD-1028,ORD-1028,CUST-003,priya.patel@example.com,Priya Patel,Delivered,2026-10-29,2026-10-30,2026-11-03,2026-11-03,In-Store Pickup,,,139.97,New York
+ORD-1029,ORD-1029,CUST-020,mateo.alvarez@example.com,Mateo Alvarez,Delivered,2026-09-22,2026-09-23,2026-09-27,2026-09-27,In-Store Pickup,,,724.97,Los Angeles
+ORD-1030,ORD-1030,CUST-017,zoe.bennett@example.com,Zoe Bennett,Delivered,2026-09-13,2026-09-14,2026-09-18,2026-09-18,Standard,UPS,TRK10965138,379.99,Online
+ORD-1031,ORD-1031,CUST-002,jordan.lee@example.com,Jordan Lee,Delivered,2026-11-07,2026-11-08,2026-11-12,2026-11-12,In-Store Pickup,,,79.99,Seattle
+ORD-1032,ORD-1032,CUST-007,olivia.nguyen@example.com,Olivia Nguyen,Delivered,2026-07-17,2026-07-18,2026-07-22,2026-07-22,Standard,FedEx,TRK57553014,479.98,Online
+ORD-1033,ORD-1033,CUST-014,lucas.silva@example.com,Lucas Silva,Delivered,2026-11-02,2026-11-03,2026-11-04,2026-11-04,Express,FedEx,TRK81979055,408.98,Online
+ORD-1034,ORD-1034,CUST-005,sofia.garcia@example.com,Sofia Garcia,Delivered,2026-09-05,2026-09-06,2026-09-10,2026-09-10,Standard,UPS,TRK41726318,674.97,Online
+ORD-1035,ORD-1035,CUST-014,lucas.silva@example.com,Lucas Silva,Delivered,2026-09-22,2026-09-23,2026-09-27,2026-09-27,In-Store Pickup,,,1819.95,Chicago
+ORD-1036,ORD-1036,CUST-018,samuel.wright@example.com,Samuel Wright,Delivered,2026-07-14,2026-07-15,2026-07-19,2026-07-19,Standard,UPS,TRK17672593,249.00,Online
+ORD-1037,ORD-1037,CUST-019,isabella.rossi@example.com,Isabella Rossi,Delivered,2026-07-03,2026-07-04,2026-07-08,2026-07-08,Standard,UPS,TRK86460539,1109.96,Online
+ORD-1038,ORD-1038,CUST-019,isabella.rossi@example.com,Isabella Rossi,Delivered,2026-10-26,2026-10-27,2026-10-31,2026-10-31,Standard,UPS,TRK52169044,74.98,Online
+ORD-1039,ORD-1039,CUST-009,grace.thompson@example.com,Grace Thompson,Delivered,2026-08-31,2026-09-01,2026-09-05,2026-09-05,Standard,FedEx,TRK27778019,784.97,Online
+ORD-1040,ORD-1040,CUST-003,priya.patel@example.com,Priya Patel,Processing,2026-12-22,,,,Standard,,,189.99,Online
+ORD-1041,ORD-1041,CUST-020,mateo.alvarez@example.com,Mateo Alvarez,Cancelled,2026-07-03,,,,Standard,,,124.98,Online
+ORD-1042,ORD-1042,CUST-001,alex.rivera@example.com,Alex Rivera,Shipped,2026-12-21,2026-12-23,2026-12-27,,Standard,USPS,TRK12345,349.98,Online
+ORD-1043,ORD-1043,CUST-004,marcus.chen@example.com,Marcus Chen,Processing,2026-12-20,,,,Standard,,,349.99,Online
+ORD-1044,ORD-1044,CUST-007,olivia.nguyen@example.com,Olivia Nguyen,Delivered,2026-09-09,2026-09-10,2026-09-14,2026-09-14,Standard,UPS,TRK47135391,249.00,Online
+ORD-1045,ORD-1045,CUST-001,alex.rivera@example.com,Alex Rivera,Delivered,2026-10-13,2026-10-14,2026-10-18,2026-10-18,Standard,UPS,TRK25015458,69.98,Online
+ORD-1046,ORD-1046,CUST-005,sofia.garcia@example.com,Sofia Garcia,Delivered,2026-08-13,2026-08-14,2026-08-18,2026-08-18,Standard,FedEx,TRK15354599,49.99,Online
+ORD-1047,ORD-1047,CUST-007,olivia.nguyen@example.com,Olivia Nguyen,Delivered,2026-10-20,2026-10-21,2026-10-25,2026-10-25,Standard,FedEx,TRK33763566,179.98,Online
+ORD-1048,ORD-1048,CUST-001,alex.rivera@example.com,Alex Rivera,Delivered,2026-08-22,2026-08-23,2026-08-24,2026-08-24,Express,FedEx,TRK24508349,79.99,Online
+ORD-1049,ORD-1049,CUST-002,jordan.lee@example.com,Jordan Lee,Shipped,2026-12-23,2026-12-24,2026-12-29,,Standard,USPS,TRK13176186,79.99,Online
+ORD-1050,ORD-1050,CUST-007,olivia.nguyen@example.com,Olivia Nguyen,Delivered,2026-09-05,2026-09-06,2026-09-10,2026-09-10,In-Store Pickup,,,159.96,Seattle

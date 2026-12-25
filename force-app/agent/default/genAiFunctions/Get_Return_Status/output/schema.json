@@ -1,0 +1,70 @@
+{
+  "unevaluatedProperties": false,
+  "properties": {
+    "outSuccess": {
+      "title": "outSuccess",
+      "description": "True if found and verified.",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outStatus": {
+      "title": "outStatus",
+      "description": "Submitted, Pending Review, Approved, Rejected, Completed or Cancelled.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outRequestType": {
+      "title": "outRequestType",
+      "description": "Return or Exchange.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outProductName": {
+      "title": "outProductName",
+      "description": "Product on the request.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outDecision": {
+      "title": "outDecision",
+      "description": "Original policy decision.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outExplanation": {
+      "title": "outExplanation",
+      "description": "Original policy explanation.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outRefundAmount": {
+      "title": "outRefundAmount",
+      "description": "Estimated refund amount.",
+      "lightning:type": "lightning__numberType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outErrorMessage": {
+      "title": "outErrorMessage",
+      "description": "Error message.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Use this action whenever a customer explicitly requests human assistance, reports fraud or an unauthorized purchase, disputes a previous refund, requests an exception to company policy, has a lost or significantly delayed package, has a high-value refund (outEscalationRecommended), or eligibility is unclear. Write inDescription so an employee can act without reading the conversation. Provide the Case number after successful creation.</description>
+    <invocationTarget>Escalate_To_Case</invocationTarget>
+    <invocationTargetType>flow</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Escalate to Case</masterLabel>
+</GenAiFunction>

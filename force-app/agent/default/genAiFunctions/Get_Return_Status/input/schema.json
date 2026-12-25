@@ -1,0 +1,24 @@
+{
+  "required": [
+    "inRequestID",
+    "inCustomerEmail"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "inRequestID": {
+      "title": "inRequestID",
+      "description": "Return request number, e.g. RR-00012.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inCustomerEmail": {
+      "title": "inCustomerEmail",
+      "description": "Email address on the original order.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": true,
+      "copilotAction:isUserInput": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

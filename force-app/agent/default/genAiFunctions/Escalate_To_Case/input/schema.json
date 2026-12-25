@@ -1,0 +1,81 @@
+{
+  "required": [
+    "inDescription",
+    "inReasonForEscalation",
+    "inIssueType"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "inCustomerEmail": {
+      "title": "inCustomerEmail",
+      "description": "Customer's email address (for follow-up and contact matching).",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": true,
+      "copilotAction:isUserInput": true
+    },
+    "inOrderNumber": {
+      "title": "inOrderNumber",
+      "description": "Related order number, if any.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inIssueType": {
+      "title": "inIssueType",
+      "description": "Short category, e.g. Human Requested, Fraud, Refund Dispute, Policy Exception, High-Value Refund, Lost Package, Ambiguous Eligibility.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inDescription": {
+      "title": "inDescription",
+      "description": "Summary of the conversation and what the customer wants, written for a human employee.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inPriority": {
+      "title": "inPriority",
+      "description": "High, Medium or Low. Fraud is always High.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inReasonForEscalation": {
+      "title": "inReasonForEscalation",
+      "description": "Why the agent could not resolve this itself.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inAgentRecommendation": {
+      "title": "inAgentRecommendation",
+      "description": "Optional: the agent's suggested next step for the employee.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inAgentConfidence": {
+      "title": "inAgentConfidence",
+      "description": "Optional: High, Medium or Low.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inApprovalRequired": {
+      "title": "inApprovalRequired",
+      "description": "Optional: true if this relates to a request awaiting approval.",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inReturnRequestID": {
+      "title": "inReturnRequestID",
+      "description": "Optional: related return request number (RR-xxxxx).",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

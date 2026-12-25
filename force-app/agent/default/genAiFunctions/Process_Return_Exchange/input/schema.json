@@ -1,0 +1,62 @@
+{
+  "required": [
+    "inOrderNumber",
+    "inCustomerEmail",
+    "inSKU",
+    "inRequestType",
+    "inReason"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "inOrderNumber": {
+      "title": "inOrderNumber",
+      "description": "Order number, e.g. ORD-1001.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inCustomerEmail": {
+      "title": "inCustomerEmail",
+      "description": "Email address on the order (identity verification).",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": true,
+      "copilotAction:isUserInput": true
+    },
+    "inSKU": {
+      "title": "inSKU",
+      "description": "SKU of the purchased item being returned or exchanged.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inRequestType": {
+      "title": "inRequestType",
+      "description": "'Return' or 'Exchange'.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inReason": {
+      "title": "inReason",
+      "description": "Customer's reason, e.g. defective, wrong size, changed mind, damaged in transit.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inReplacementSKU": {
+      "title": "inReplacementSKU",
+      "description": "Exchanges only: SKU of the replacement product.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inItemCondition": {
+      "title": "inItemCondition",
+      "description": "Unopened, Opened or Defective. Leave blank if the customer has not said; unknown electronics are treated as opened.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

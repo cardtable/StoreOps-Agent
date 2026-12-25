@@ -1,0 +1,24 @@
+{
+  "required": [
+    "inProductSKU",
+    "inStoreLocation"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "inProductSKU": {
+      "title": "inProductSKU",
+      "description": "Exact product SKU (preferred), or a product name / keyword such as 'Sony WH-1000XM5'.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "inStoreLocation": {
+      "title": "inStoreLocation",
+      "description": "Store location. Valid stores: Los Angeles, San Francisco, Seattle, New York, Chicago. Common abbreviations (LA, SF, NYC) are accepted.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

@@ -1,0 +1,102 @@
+{
+  "unevaluatedProperties": false,
+  "properties": {
+    "outSuccess": {
+      "title": "outSuccess",
+      "description": "True only if the order was found AND identity was verified.",
+      "lightning:type": "lightning__booleanType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outOrderNumber": {
+      "title": "outOrderNumber",
+      "description": "Order number.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outOrderStatus": {
+      "title": "outOrderStatus",
+      "description": "Processing, Shipped, Delivered, Delayed or Cancelled.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outOrderDate": {
+      "title": "outOrderDate",
+      "description": "Order date (YYYY-MM-DD).",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outShippingMethod": {
+      "title": "outShippingMethod",
+      "description": "Standard, Express or In-Store Pickup.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outCarrier": {
+      "title": "outCarrier",
+      "description": "Shipping carrier.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outTrackingNumber": {
+      "title": "outTrackingNumber",
+      "description": "Carrier tracking number, if shipped.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outEstimatedDelivery": {
+      "title": "outEstimatedDelivery",
+      "description": "Estimated delivery date (YYYY-MM-DD).",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outDeliveryDate": {
+      "title": "outDeliveryDate",
+      "description": "Actual delivery date (YYYY-MM-DD), blank if not delivered.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outOrderTotal": {
+      "title": "outOrderTotal",
+      "description": "Order total in USD.",
+      "lightning:type": "lightning__numberType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outItemSummary": {
+      "title": "outItemSummary",
+      "description": "Semicolon-separated list of items: quantity, name, SKU, unit price, return status.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "outErrorMessage": {
+      "title": "outErrorMessage",
+      "description": "Reason the lookup failed. Safe to show to the customer.",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

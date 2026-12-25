@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Return_Status__c</fullName>
+    <description>Requested values are set by the agent flow; Returned/Exchanged only by a human or warehouse system.</description>
+    <label>Return Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Not Returned</fullName>
+                <default>true</default>
+                <label>Not Returned</label>
+            </value>
+            <value>
+                <fullName>Return Requested</fullName>
+                <default>false</default>
+                <label>Return Requested</label>
+            </value>
+            <value>
+                <fullName>Exchange Requested</fullName>
+                <default>false</default>
+                <label>Exchange Requested</label>
+            </value>
+            <value>
+                <fullName>Returned</fullName>
+                <default>false</default>
+                <label>Returned</label>
+            </value>
+            <value>
+                <fullName>Exchanged</fullName>
+                <default>false</default>
+                <label>Exchanged</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

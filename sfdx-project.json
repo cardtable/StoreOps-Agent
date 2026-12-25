@@ -1,0 +1,11 @@
+{
+  "packageDirectories": [
+    { "path": "force-app/main", "default": true },
+    { "path": "force-app/knowledge" },
+    { "path": "force-app/agent" }
+  ],
+  "name": "StoreOps-Agent",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "62.0"
+}

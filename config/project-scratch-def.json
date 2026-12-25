@@ -1,0 +1,9 @@
+{
+  "orgName": "StoreOps Retail",
+  "edition": "Developer",
+  "features": ["Knowledge", "EnableSetPasswordInApi"],
+  "settings": {
+    "knowledgeSettings": { "enableKnowledge": true, "enableLightningKnowledge": true },
+    "lightningExperienceSettings": { "enableS1DesktopEnabled": true }
+  }
+}

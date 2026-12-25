@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types><members>*</members><name>CustomObject</name></types>
+    <types><members>Case.Escalation_Reason__c</members><members>Case.Issue_Type__c</members><members>Case.Related_Order_Number__c</members><members>Case.Agent_Confidence__c</members><members>Case.Approval_Required__c</members><members>Case.Agent_Recommendation__c</members><members>Case.Related_Return_Request__c</members><members>Case.Escalated_By_Agent__c</members><members>Contact.StoreOps_Customer_Id__c</members><name>CustomField</name></types>
+    <types><members>Get_Order_Details</members><members>Check_Inventory</members><members>Process_Return_Exchange</members><members>Escalate_To_Case</members><members>Get_Return_Status</members><members>Return_Request_Submit_For_Approval</members><members>Return_Request_Sync_Item_Status</members><name>Flow</name></types>
+    <types><members>Return_Request__c.Return_Request_Approval</members><name>ApprovalProcess</name></types>
+    <types><members>Return_Request__c</members><name>Workflow</name></types>
+    <types><members>StoreOps_Escalations</members><members>StoreOps_Returns_Approvers</members><name>Queue</name></types>
+    <types><members>StoreOps_Operations</members><members>StoreOps_Agent_Access</members><name>PermissionSet</name></types>
+    <types><members>StoreOps</members><name>CustomApplication</name></types>
+    <types><members>*</members><name>CustomTab</name></types>
+    <types><members>*</members><name>Layout</name></types>
+    <types><members>StoreOpsFlowTest</members><name>ApexClass</name></types>
+    <version>62.0</version>
+</Package>
